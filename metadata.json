@@ -1,0 +1,6 @@
+{
+  "name": "Personal Fitness Planner",
+  "description": "Create a modest, editable weekly workout schedule from your goal, days and equipment.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
